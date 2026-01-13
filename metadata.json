@@ -1,0 +1,7 @@
+{
+  "name": "블루베리튜브 분석기 (BlueberryTube Analytics)",
+  "description": "크리에이터와 마케터를 위한 친근하고 강력한 유튜브 영상 분석 도구입니다. 키워드 검색, 구독자 대비 조회수 비율 분석, 필터링 및 엑셀 저장 기능을 제공합니다.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
